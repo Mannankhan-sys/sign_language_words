@@ -8,10 +8,8 @@ A real-time sign language recognition system using MediaPipe hand landmarks and 
 
 ```
 sign_language_project/
-├── 1_collect_data.py      →  Collects hand landmark data via webcam
 ├── 2_train_model.py       →  Trains an LSTM model on collected data
 ├── 3_run_detector.py      →  Real-time detection (standalone OpenCV window)
-├── 4_app.py               →  Streamlit web app (browser-based)
 ├── requirements.txt       →  All Python dependencies
 ├── README.md              →  This file
 └── dataset/               →  Created automatically when you collect data
@@ -48,7 +46,6 @@ pip install streamlit streamlit-webrtc av
 
 ### Phase 1 — Collect Data
 ```bash
-python 1_collect_data.py
 ```
 - A webcam window opens
 - You'll record **100 samples** for each of the **20 signs**
@@ -73,13 +70,6 @@ python 3_run_detector.py
 - Shows detected sign, confidence score, and accumulated sentence
 - Controls: `q` to quit, `c` to clear sentence
 
-### Phase 4 — Run Web App (Streamlit)
-```bash
-streamlit run 4_app.py
-```
-- Opens in your browser (usually http://localhost:8501)
-- Polished dark UI with webcam, detection display, and sentence builder
-- Requires `model.keras` and `label_encoder.json` to be in the same folder
 
 ---
 
@@ -87,11 +77,9 @@ streamlit run 4_app.py
 
 | Sign | Sign | Sign | Sign |
 |------|------|------|------|
-| Hello | Thank You | Please | Sorry |
-| Yes | No | Good | Bad |
-| Help | Water | Food | Name |
-| How | What | Where | Love |
-| Family | Student | Teacher | Pakistan |
+| Hello | Thank You | Please 
+| Yes | No | Bad |
+| Help | Water | Food | 
 
 ---
 
