@@ -1,0 +1,10 @@
+{
+  "hello": 0,
+  "thank_you": 1,
+  "please": 2,
+  "yes": 3,
+  "no": 4,
+  "bad": 5,
+  "help": 6,
+  "water": 7
+}
